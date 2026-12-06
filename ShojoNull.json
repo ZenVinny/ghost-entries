@@ -6,8 +6,8 @@
   "cover": "https://uploads.mangadex.org/covers/cb114652-dbaa-49bc-b49a-ac9483967a78/1e612903-bd6d-4597-99d5-bbfc19164d14.jpg",
   "chapters": {
     "1": {
-      "title": "The Girl ⊄ The World",
-      "volume": "",
+      "title": "The Girl & the World",
+      "volume": "1",
       "last_updated": "2145884400",
       "groups": {
         "": [
@@ -17,7 +17,7 @@
     },
     "2": {
       "title": "Dragon Breakfast",
-      "volume": "",
+      "volume": "1",
       "last_updated": "2145884400",
       "groups": {
         "": [
@@ -27,7 +27,7 @@
     },
     "3": {
       "title": "Grand Guignol",
-      "volume": "",
+      "volume": "1",
       "last_updated": "2145884400",
       "groups": {
         "": [
@@ -37,7 +37,7 @@
     },
     "4": {
       "title": "Yesterday's Killer",
-      "volume": "",
+      "volume": "1",
       "last_updated": "1787770500",
       "groups": {
         "": [
@@ -46,7 +46,7 @@
       }
     },
     "5": {
-      "title": "Você deveria confiar nele",
+      "title": "You Should Trust Him",
       "volume": "1",
       "last_updated": "1715309604",
       "groups": {
@@ -56,7 +56,7 @@
       }
     },
     "6": {
-      "title": "Vamos para o mercado negro",
+      "title": "Let's Go to the Black Market",
       "volume": "2",
       "last_updated": "1715404010",
       "groups": {
@@ -66,7 +66,7 @@
       }
     },
     "7": {
-      "title": "",
+      "title": "Human Cruelty",
       "volume": "2",
       "last_updated": "1700759035",
       "groups": {
@@ -76,7 +76,7 @@
       }
     },
     "8": {
-      "title": "Um homem chamado Tohru Amemiya",
+      "title": "A Man Named Tohru Amamiya",
       "volume": "2",
       "last_updated": "1719118857",
       "groups": {
@@ -86,7 +86,7 @@
       }
     },
     "9": {
-      "title": "",
+      "title": "Marigolds",
       "volume": "2",
       "last_updated": "1703179613",
       "groups": {
@@ -96,7 +96,7 @@
       }
     },
     "10": {
-      "title": "",
+      "title": "Neo-Joshuan Movement",
       "volume": "2",
       "last_updated": "1705236123",
       "groups": {
@@ -106,7 +106,7 @@
       }
     },
     "11": {
-      "title": "",
+      "title": "That's Enough",
       "volume": "2",
       "last_updated": "1708013760",
       "groups": {
@@ -116,7 +116,7 @@
       }
     },
     "12": {
-      "title": "",
+      "title": "The Best Chance Is to Fight",
       "volume": "2",
       "last_updated": "1709224070",
       "groups": {
@@ -126,7 +126,7 @@
       }
     },
     "13": {
-      "title": "",
+      "title": "How the Police Fight",
       "volume": "2",
       "last_updated": "1710430305",
       "groups": {
@@ -136,7 +136,7 @@
       }
     },
     "14": {
-      "title": "",
+      "title": "I Don't Get Human Logic",
       "volume": "2",
       "last_updated": "1711642506",
       "groups": {
@@ -146,7 +146,7 @@
       }
     },
     "15": {
-      "title": "",
+      "title": "Suspects Identified",
       "volume": "3",
       "last_updated": "1712853249",
       "groups": {
@@ -156,7 +156,7 @@
       }
     },
     "16": {
-      "title": "",
+      "title": "Perps with the Most Passion",
       "volume": "3",
       "last_updated": "1714670690",
       "groups": {
@@ -166,7 +166,7 @@
       }
     },
     "17": {
-      "title": "",
+      "title": "The Police Officer with the Most Heinous Passion",
       "volume": "3",
       "last_updated": "1715872109",
       "groups": {
@@ -176,7 +176,7 @@
       }
     },
     "18": {
-      "title": "",
+      "title": "Riaha at Death's Door",
       "volume": "3",
       "last_updated": "1717082072",
       "groups": {
@@ -186,7 +186,7 @@
       }
     },
     "19": {
-      "title": "",
+      "title": "The Underground City and the Politician",
       "volume": "3",
       "last_updated": "1718291124",
       "groups": {
@@ -196,7 +196,7 @@
       }
     },
     "20": {
-      "title": "",
+      "title": "Kill All Humans!!",
       "volume": "3",
       "last_updated": "1719510723",
       "groups": {
@@ -206,7 +206,7 @@
       }
     },
     "21": {
-      "title": "",
+      "title": "Birth of the Gijin",
       "volume": "3",
       "last_updated": "1745672199",
       "groups": {
@@ -216,7 +216,7 @@
       }
     },
     "22": {
-      "title": "",
+      "title": "The Day of Revolution",
       "volume": "3",
       "last_updated": "1746896078",
       "groups": {
@@ -226,8 +226,8 @@
       }
     },
     "23": {
-      "title": "",
-      "volume": "",
+      "title": "A Lump of Flesh in Her Image",
+      "volume": "3",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -236,8 +236,8 @@
       }
     },
     "24": {
-      "title": "",
-      "volume": "",
+      "title": "As a Human",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -246,8 +246,8 @@
       }
     },
     "25": {
-      "title": "",
-      "volume": "",
+      "title": "Riaha's Awakening",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -256,8 +256,8 @@
       }
     },
     "26": {
-      "title": "",
-      "volume": "",
+      "title": "With the Feelings of the Deceased",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -266,8 +266,8 @@
       }
     },
     "27": {
-      "title": "",
-      "volume": "",
+      "title": "Extermination and Resistance",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -276,8 +276,8 @@
       }
     },
     "28": {
-      "title": "",
-      "volume": "",
+      "title": "Versus Rikuo Kamiki",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -286,8 +286,8 @@
       }
     },
     "29": {
-      "title": "",
-      "volume": "",
+      "title": "Raw Battle",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -296,8 +296,8 @@
       }
     },
     "30": {
-      "title": "",
-      "volume": "",
+      "title": "Determination and Compensation",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -306,8 +306,8 @@
       }
     },
     "31": {
-      "title": "",
-      "volume": "",
+      "title": "The Birth of the Gijin God",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -316,8 +316,8 @@
       }
     },
     "32": {
-      "title": "",
-      "volume": "",
+      "title": "The Girl & the World",
+      "volume": "4",
       "last_updated": "1794895200",
       "groups": {
         "": [
@@ -327,28 +327,8 @@
     },
     "33": {
       "title": "Life on This Planet",
-      "volume": "",
+      "volume": "4",
       "last_updated": "1787770506",
-      "groups": {
-        "": [
-          ""
-        ]
-      }
-    },
-    "5.5": {
-      "title": "Bebê Dragão",
-      "volume": "1",
-      "last_updated": "1715309841",
-      "groups": {
-        "": [
-          ""
-        ]
-      }
-    },
-    "6.5": {
-      "title": "São tudo isso...?",
-      "volume": "2",
-      "last_updated": "1715404250",
       "groups": {
         "": [
           ""
